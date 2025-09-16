@@ -1,0 +1,14 @@
+<Files "config.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "check_users.sql">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "update_users.sql">
+    Order allow,deny
+    Deny from all
+</Files>
